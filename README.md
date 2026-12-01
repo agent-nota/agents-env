@@ -74,7 +74,7 @@ The store location comes from `shared.skills_root` in the registry. The scripts 
 Fetch from your repository into the user store, then link:
 
 ```bash
-curl -fsSL "https://raw.githubusercontent.com/xianghongai/agents-env/main/setup-skills.sh" \
+curl -fsSL "https://raw.githubusercontent.com/agent-nota/agents-env/main/setup-skills.sh" \
   | bash -s -- --scope user --repo https://github.com/someone/my-skills.git
 ```
 
@@ -85,7 +85,7 @@ From a checkout of this repository, run `./setup-skills.sh` instead. The registr
 From the root of the target repository:
 
 ```bash
-curl -fsSL "https://raw.githubusercontent.com/xianghongai/agents-env/main/setup-skills.sh" \
+curl -fsSL "https://raw.githubusercontent.com/agent-nota/agents-env/main/setup-skills.sh" \
   | bash -s -- --scope project --repo https://github.com/someone/team-skills.git
 ```
 
@@ -94,7 +94,7 @@ Skills land in the repository's `.agents/skills/`. Links go to each agent's proj
 ### Take only some Skills from a large collection
 
 ```bash
-curl -fsSL "https://raw.githubusercontent.com/xianghongai/agents-env/main/setup-skills.sh" \
+curl -fsSL "https://raw.githubusercontent.com/agent-nota/agents-env/main/setup-skills.sh" \
   | bash -s -- --scope user --repo https://github.com/someone/mixed-repo.git \
     --path skills/.curated --skill alpha-skill --skill beta-skill
 ```
@@ -106,7 +106,7 @@ curl -fsSL "https://raw.githubusercontent.com/xianghongai/agents-env/main/setup-
 Run the same fetch command with `--force`:
 
 ```bash
-curl -fsSL "https://raw.githubusercontent.com/xianghongai/agents-env/main/setup-skills.sh" \
+curl -fsSL "https://raw.githubusercontent.com/agent-nota/agents-env/main/setup-skills.sh" \
   | bash -s -- --scope user --repo https://github.com/someone/my-skills.git --force
 ```
 
@@ -117,7 +117,7 @@ curl -fsSL "https://raw.githubusercontent.com/xianghongai/agents-env/main/setup-
 Pass only `--scope`:
 
 ```bash
-curl -fsSL "https://raw.githubusercontent.com/xianghongai/agents-env/main/setup-skills.sh" \
+curl -fsSL "https://raw.githubusercontent.com/agent-nota/agents-env/main/setup-skills.sh" \
   | bash -s -- --scope user
 ```
 
@@ -138,7 +138,7 @@ Git clones only committed content, so commit before each test.
 Every `curl ... | bash` run downloads the script and the registry again. Install both scripts as commands once, and you can run them directly:
 
 ```bash
-curl -fsSL "https://raw.githubusercontent.com/xianghongai/agents-env/main/setup-skills.sh" \
+curl -fsSL "https://raw.githubusercontent.com/agent-nota/agents-env/main/setup-skills.sh" \
   | bash -s -- --install
 ```
 
@@ -304,21 +304,21 @@ Once the commands are installed, run `setup-instructions --scope user` directly,
 User scope:
 
 ```bash
-curl -fsSL "https://raw.githubusercontent.com/xianghongai/agents-env/main/setup-instructions.sh" \
+curl -fsSL "https://raw.githubusercontent.com/agent-nota/agents-env/main/setup-instructions.sh" \
   | bash -s -- --scope user
 ```
 
 Project scope (`cd` into the target repository first):
 
 ```bash
-curl -fsSL "https://raw.githubusercontent.com/xianghongai/agents-env/main/setup-instructions.sh" \
+curl -fsSL "https://raw.githubusercontent.com/agent-nota/agents-env/main/setup-instructions.sh" \
   | bash -s -- --scope project
 ```
 
 Limit the run to some agents with a comma-separated list of registry agent IDs:
 
 ```bash
-curl -fsSL "https://raw.githubusercontent.com/xianghongai/agents-env/main/setup-instructions.sh" \
+curl -fsSL "https://raw.githubusercontent.com/agent-nota/agents-env/main/setup-instructions.sh" \
   | bash -s -- --scope project --agent <agent-id>,<agent-id>
 ```
 

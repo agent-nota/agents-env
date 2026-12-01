@@ -30,7 +30,7 @@ msg() {
   if [ "$UI_LANG" = "zh-CN" ]; then printf "$msg_zh_cn" "$@"; else printf "$msg_en" "$@"; fi
 }
 
-readonly GITHUB_REPOSITORY="xianghongai/agents-env"
+readonly GITHUB_REPOSITORY="agent-nota/agents-env"
 readonly DEFAULT_GITHUB_BRANCH="main"
 # 安装为命令后的固定落点：命令在 ~/.local/bin，数据在 ~/.local/share/<应用名>。
 readonly INSTALL_APP_NAME="agents-env"

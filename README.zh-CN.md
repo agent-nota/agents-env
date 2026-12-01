@@ -74,7 +74,7 @@ Instructions 的思路相同，机制不同。`setup-instructions.sh` 为每个 
 把个人仓库中的 Skill 获取进用户级共享库，并完成软链：
 
 ```bash
-curl -fsSL "https://raw.githubusercontent.com/xianghongai/agents-env/main/setup-skills.sh" \
+curl -fsSL "https://raw.githubusercontent.com/agent-nota/agents-env/main/setup-skills.sh" \
   | bash -s -- --scope user --repo https://github.com/someone/my-skills.git
 ```
 
@@ -85,7 +85,7 @@ curl -fsSL "https://raw.githubusercontent.com/xianghongai/agents-env/main/setup-
 在目标仓库的根目录运行：
 
 ```bash
-curl -fsSL "https://raw.githubusercontent.com/xianghongai/agents-env/main/setup-skills.sh" \
+curl -fsSL "https://raw.githubusercontent.com/agent-nota/agents-env/main/setup-skills.sh" \
   | bash -s -- --scope project --repo https://github.com/someone/team-skills.git
 ```
 
@@ -94,7 +94,7 @@ Skill 落在仓库的 `.agents/skills/` 中。软链写入各 Agent 的项目级
 ### 只取大仓库中的一部分
 
 ```bash
-curl -fsSL "https://raw.githubusercontent.com/xianghongai/agents-env/main/setup-skills.sh" \
+curl -fsSL "https://raw.githubusercontent.com/agent-nota/agents-env/main/setup-skills.sh" \
   | bash -s -- --scope user --repo https://github.com/someone/mixed-repo.git \
     --path skills/.curated --skill alpha-skill --skill beta-skill
 ```
@@ -106,7 +106,7 @@ curl -fsSL "https://raw.githubusercontent.com/xianghongai/agents-env/main/setup-
 在获取命令后加上 `--force`：
 
 ```bash
-curl -fsSL "https://raw.githubusercontent.com/xianghongai/agents-env/main/setup-skills.sh" \
+curl -fsSL "https://raw.githubusercontent.com/agent-nota/agents-env/main/setup-skills.sh" \
   | bash -s -- --scope user --repo https://github.com/someone/my-skills.git --force
 ```
 
@@ -117,7 +117,7 @@ curl -fsSL "https://raw.githubusercontent.com/xianghongai/agents-env/main/setup-
 只带 `--scope`：
 
 ```bash
-curl -fsSL "https://raw.githubusercontent.com/xianghongai/agents-env/main/setup-skills.sh" \
+curl -fsSL "https://raw.githubusercontent.com/agent-nota/agents-env/main/setup-skills.sh" \
   | bash -s -- --scope user
 ```
 
@@ -138,7 +138,7 @@ Git 只克隆已提交的内容，所以每次测试前都要先提交。
 每次都用 `curl ... | bash` 运行时，脚本与注册表都会重新下载。把两个脚本装成命令之后，就可以直接运行：
 
 ```bash
-curl -fsSL "https://raw.githubusercontent.com/xianghongai/agents-env/main/setup-skills.sh" \
+curl -fsSL "https://raw.githubusercontent.com/agent-nota/agents-env/main/setup-skills.sh" \
   | bash -s -- --install
 ```
 
@@ -304,21 +304,21 @@ setup-skills prune --scope user --dry-run
 用户级：
 
 ```bash
-curl -fsSL "https://raw.githubusercontent.com/xianghongai/agents-env/main/setup-instructions.sh" \
+curl -fsSL "https://raw.githubusercontent.com/agent-nota/agents-env/main/setup-instructions.sh" \
   | bash -s -- --scope user
 ```
 
 项目级（先 `cd` 进目标仓库）：
 
 ```bash
-curl -fsSL "https://raw.githubusercontent.com/xianghongai/agents-env/main/setup-instructions.sh" \
+curl -fsSL "https://raw.githubusercontent.com/agent-nota/agents-env/main/setup-instructions.sh" \
   | bash -s -- --scope project
 ```
 
 只处理部分 Agent，用逗号分隔注册表中的 Agent 标识：
 
 ```bash
-curl -fsSL "https://raw.githubusercontent.com/xianghongai/agents-env/main/setup-instructions.sh" \
+curl -fsSL "https://raw.githubusercontent.com/agent-nota/agents-env/main/setup-instructions.sh" \
   | bash -s -- --scope project --agent <agent-id>,<agent-id>
 ```
 

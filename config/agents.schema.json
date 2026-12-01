@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://raw.githubusercontent.com/xianghongai/agents-env/main/config/agents.schema.json",
+  "$id": "https://raw.githubusercontent.com/agent-nota/agents-env/main/config/agents.schema.json",
   "title": "Agents Registry",
   "description": "AI Agent 的 Instructions 与 Skills 约定，分两层：shared 是跨 Agent 的公共投放点（基准层），agents 是各家自己的落点（Agent 层）。脚本只执行此处声明的内容，不内置任何关于某个 Agent 支持何种机制的判断。新增 Agent 或调整约定只改本文件，不改脚本。",
   "type": "object",
